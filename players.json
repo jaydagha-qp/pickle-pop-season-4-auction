@@ -1,0 +1,282 @@
+[
+  {
+    "serial": 1,
+    "name": "Dhiyaan Kunal Shah",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-01.jpg"
+  },
+  {
+    "serial": 2,
+    "name": "Parth kamlesh rita",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Captain",
+    "photo": "assets/player-02.jpeg"
+  },
+  {
+    "serial": 3,
+    "name": "Rishi Faria",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Captain",
+    "photo": "assets/player-03.jpg"
+  },
+  {
+    "serial": 4,
+    "name": "Rajiiv satra",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-04.jpg"
+  },
+  {
+    "serial": 5,
+    "name": "Pratik jayesh gada",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-05.png"
+  },
+  {
+    "serial": 6,
+    "name": "Kaksharaj Satra",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Captain",
+    "photo": "assets/player-06.jpeg"
+  },
+  {
+    "serial": 7,
+    "name": "Devarya satra",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Captain",
+    "photo": "assets/player-07.jpg"
+  },
+  {
+    "serial": 8,
+    "name": "Manthan Bhavesh shah",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-08.jpg"
+  },
+  {
+    "serial": 9,
+    "name": "Hiren Kariya",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-09.png"
+  },
+  {
+    "serial": 10,
+    "name": "Rutva Shah",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-10.jpeg"
+  },
+  {
+    "serial": 11,
+    "name": "DARSHAN  GALA",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-11.jpeg"
+  },
+  {
+    "serial": 12,
+    "name": "heet dharmesh chheda",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-12.jpg"
+  },
+  {
+    "serial": 13,
+    "name": "Jay Dagha",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-13.jpeg"
+  },
+  {
+    "serial": 14,
+    "name": "Hiren Gala",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-14.jpeg"
+  },
+  {
+    "serial": 15,
+    "name": "Aaryan Kantilal Satra",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-15.jpg"
+  },
+  {
+    "serial": 16,
+    "name": "Jainam",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Captain",
+    "photo": "assets/player-16.jpeg"
+  },
+  {
+    "serial": 17,
+    "name": "Meet gada",
+    "gender": "Male",
+    "category": "Beginner",
+    "role": "Captain",
+    "photo": "assets/player-17.png"
+  },
+  {
+    "serial": 18,
+    "name": "Rajesh Mansukh Vadhan",
+    "gender": "Male",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-18.jpeg"
+  },
+  {
+    "serial": 19,
+    "name": "Riya parth rita",
+    "gender": "Female",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-19.jpeg"
+  },
+  {
+    "serial": 20,
+    "name": "Hriti Satra",
+    "gender": "Female",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-20.jpeg"
+  },
+  {
+    "serial": 21,
+    "name": "Esha",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-21.jpeg"
+  },
+  {
+    "serial": 22,
+    "name": "Prachi",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-22.jpeg"
+  },
+  {
+    "serial": 23,
+    "name": "Heli aadesh shah",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-23.jpeg"
+  },
+  {
+    "serial": 24,
+    "name": "Tirtha shah",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-24.jpeg"
+  },
+  {
+    "serial": 25,
+    "name": "Jiiya gala",
+    "gender": "Female",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-25.jpg"
+  },
+  {
+    "serial": 26,
+    "name": "Kripa Kunal Shah",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-26.png"
+  },
+  {
+    "serial": 27,
+    "name": "Prachi Satra",
+    "gender": "Female",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-27.jpg"
+  },
+  {
+    "serial": 28,
+    "name": "Sweta karia",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-28.jpeg"
+  },
+  {
+    "serial": 29,
+    "name": "juhi nishar",
+    "gender": "Female",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-29.jpg"
+  },
+  {
+    "serial": 30,
+    "name": "Jaini hansraj gala",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-30.jpg"
+  },
+  {
+    "serial": 31,
+    "name": "Drashti gada",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-31.jpeg"
+  },
+  {
+    "serial": 32,
+    "name": "Kriya Shah",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-32.jpeg"
+  },
+  {
+    "serial": 33,
+    "name": "Jiya Chheda",
+    "gender": "Female",
+    "category": "Intermediate",
+    "role": "Player",
+    "photo": "assets/player-33.jpeg"
+  },
+  {
+    "serial": 34,
+    "name": "Tanisha Gala",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-34.jpeg"
+  },
+  {
+    "serial": 35,
+    "name": "Hemi Chheda",
+    "gender": "Female",
+    "category": "Beginner",
+    "role": "Player",
+    "photo": "assets/player-35.jpeg"
+  }
+]

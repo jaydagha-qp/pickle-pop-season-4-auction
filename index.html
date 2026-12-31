@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pickle Pop Season 4 | Live Auction</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar">
+  <img src="assets/pickle-pop-logo.png" class="logo" alt="Pickle Pop">
+  <div class="live"><span class="pulse"></span><span id="connection">CONNECTING</span></div>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">SEASON 04 · MIXED DOUBLES · LIVE AUCTION</p><h1>BUILD YOUR <span>WINNING TEAM.</span></h1><p class="sub">Every bid counts. Every player matters.</p></div>
+    <div class="hero-stats"><div><b id="playerCount">35</b><small>REGISTERED PLAYERS</small></div><div><b>6</b><small>TEAMS</small></div><div><b>₹50L</b><small>TEAM PURSE</small></div></div>
+  </section>
+
+  <section class="current panel">
+    <div class="section-head"><div><p class="eyebrow">ON THE AUCTION BLOCK</p><h2>Current player</h2></div><span id="auctionStatus" class="status">WAITING</span></div>
+    <div id="currentPlayer" class="current-empty">Auction has not started yet. The organiser will bring the first player to the block.</div>
+    <div class="bid-strip">
+      <div><small>CURRENT HIGHEST BID</small><strong id="currentBid">—</strong></div>
+      <div><small>LEADING TEAM</small><strong id="leadingTeam">—</strong></div>
+      <div><small>PLAYER BASE PRICE</small><strong id="basePrice">—</strong></div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><p class="eyebrow">THE FRANCHISES</p><h2>Team budgets & squads</h2></div><span class="muted">Live updates</span></div>
+    <div id="teams" class="team-grid"></div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><p class="eyebrow">RACE TO THE TOP</p><h2>Auction leaderboard</h2></div><span class="muted">Squad progress</span></div>
+    <div class="panel table-wrap"><table><thead><tr><th>RANK</th><th>TEAM</th><th>PLAYERS BOUGHT</th><th>SPENT</th><th>REMAINING</th></tr></thead><tbody id="leaderboard"></tbody></table></div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><p class="eyebrow">AUCTION FLOOR</p><h2>Player directory</h2></div><input id="playerSearch" class="search" placeholder="Search players…"></div>
+    <div id="players" class="player-grid"></div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><p class="eyebrow">EVERY HAMMER FALL</p><h2>Live auction history</h2></div></div>
+    <div class="panel table-wrap"><table><thead><tr><th>#</th><th>Player</th><th>Category</th><th>Team</th><th>Winning bid</th></tr></thead><tbody id="history"><tr><td colspan="5" class="muted">No players sold yet.</td></tr></tbody></table></div>
+  </section>
+
+  <section class="section-block admin-wrap">
+    <div class="section-head"><div><p class="eyebrow">ORGANISER ACCESS</p><h2>Admin control room</h2></div><button id="adminToggle" class="btn ghost">Admin login</button></div>
+    <div id="adminPanel" class="panel admin-panel hidden">
+      <div id="loginBox"><p class="muted">Sign in with the admin email and password created in Supabase Authentication.</p><div class="form-row"><input id="adminEmail" type="email" placeholder="Admin email"><input id="adminPassword" type="password" placeholder="Password"><button id="loginBtn" class="btn primary">Sign in</button></div></div>
+      <div id="controls" class="hidden">
+        <div class="admin-top"><b>Signed in as organiser</b><button id="logoutBtn" class="btn ghost">Sign out</button></div>
+        <div class="admin-grid">
+          <label>Player<select id="auctionPlayer"></select></label>
+          <label>Base price (₹ Lakhs)<input id="auctionBase" type="number" min="0" step="0.5" value="3"></label>
+          <button id="startPlayer" class="btn primary">Bring to auction</button>
+          <label>Leading team<select id="bidTeam"></select></label>
+          <label>Current bid (₹ Lakhs)<input id="bidAmount" type="number" min="0" step="0.5"></label>
+          <button id="updateBid" class="btn secondary">Update live bid</button>
+          <label>Winning team<select id="winnerTeam"></select></label>
+          <label>Final amount (₹ Lakhs)<input id="finalAmount" type="number" min="0" step="0.5"></label>
+          <button id="sellPlayer" class="btn pink">Mark SOLD</button>
+          <button id="unsoldPlayer" class="btn ghost">Mark UNSOLD</button>
+        </div>
+        <p id="adminMessage" class="muted small"></p>
+      </div>
+    </div>
+  </section>
+  <footer>© PICKLE POP SEASON 04 <span>PLAY HARD. BID SMART.</span></footer>
+</main>
+<script src="app.js"></script>
+</body></html>
