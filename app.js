@@ -1,6 +1,6 @@
 const SUPABASE_URL = "https://fvngxsznkfrdvcyeczmm.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_G8QINCTvmQ6ap2mRUVGVvA_g_8AL8tI";
-const players = await (await fetch("players.json")).json();
+const players = await (await fetch("./players.json")).json();
 const $ = id => document.getElementById(id);
 const money = n => `₹${Number(n||0).toFixed(1).replace(/\.0$/,"")}L`;
 const ready = !SUPABASE_URL.startsWith("PASTE_") && !SUPABASE_ANON_KEY.startsWith("PASTE_");
