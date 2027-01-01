@@ -1,5 +1,4 @@
 -- Pickle Pop Season 4 auction schema. Run once in Supabase SQL Editor.
--- Registration category 'Never played before' is normalised to 'Beginner' in players.json.
 create extension if not exists pgcrypto;
 
 create table if not exists public.picklepop_admins (
@@ -78,9 +77,9 @@ insert into public.picklepop_players(serial,name,gender,category,role,photo) val
 (29, 'juhi nishar', 'Female', 'Intermediate', 'Player', 'assets/player-29.jpg'),
 (30, 'Jaini hansraj gala', 'Female', 'Beginner', 'Player', 'assets/player-30.jpg'),
 (31, 'Drashti gada', 'Female', 'Beginner', 'Player', 'assets/player-31.jpeg'),
-(32, 'Kriya Shah', 'Female', 'Beginner', 'Player', 'assets/player-32.jpeg'),
+(32, 'Kriya Shah', 'Female', 'Never played before', 'Player', 'assets/player-32.jpeg'),
 (33, 'Jiya Chheda', 'Female', 'Intermediate', 'Player', 'assets/player-33.jpeg'),
-(34, 'Tanisha Gala', 'Female', 'Beginner', 'Player', 'assets/player-34.jpeg'),
+(34, 'Tanisha Gala', 'Female', 'Never played before', 'Player', 'assets/player-34.jpeg'),
 (35, 'Hemi Chheda', 'Female', 'Beginner', 'Player', 'assets/player-35.jpeg')
 on conflict(serial) do update set name=excluded.name, gender=excluded.gender,
  category=excluded.category, role=excluded.role, photo=excluded.photo;

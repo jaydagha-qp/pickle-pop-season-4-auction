@@ -1,11 +1,11 @@
-const SUPABASE_URL = "https://fvngxsznkfrdvcyezcmm.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_G8QINCTvmQ6ap2mRUVGVvA_g_8AL8tI";
-const players = await (await fetch("./players.json")).json();
+const SUPABASE_URL = "PASTE_YOUR_SUPABASE_PROJECT_URL";
+const SUPABASE_ANON_KEY = "PASTE_YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY";
+const players = await (await fetch("players.json")).json();
 const $ = id => document.getElementById(id);
 const money = n => `₹${Number(n||0).toFixed(1).replace(/\.0$/,"")}L`;
 const ready = !SUPABASE_URL.startsWith("PASTE_") && !SUPABASE_ANON_KEY.startsWith("PASTE_");
 let sb=null, teams=[], sales=[], state=null, isAdmin=false;
-const basePrices={"Intermediate":5,"Beginner":3}; // "Never played before" registrations are normalised to Beginner.
+const basePrices={"Intermediate":5,"Beginner":3}; // "Never played before" must be assigned a base price by the organiser before bidding.
 function setMessage(s){$("adminMessage").textContent=s}
 function teamName(id){return teams.find(t=>t.id===id)?.name||"—"}
 function teamPlayers(id){return sales.filter(s=>s.team_id===id)}
