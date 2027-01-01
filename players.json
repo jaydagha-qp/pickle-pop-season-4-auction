@@ -5,7 +5,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-01.jpg"
+    "photo": "assets/player-01.webp"
   },
   {
     "serial": 2,
@@ -13,7 +13,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Captain",
-    "photo": "assets/player-02.jpeg"
+    "photo": "assets/player-02.webp"
   },
   {
     "serial": 3,
@@ -21,7 +21,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Captain",
-    "photo": "assets/player-03.jpg"
+    "photo": "assets/player-03.webp"
   },
   {
     "serial": 4,
@@ -29,7 +29,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-04.jpg"
+    "photo": "assets/player-04.webp"
   },
   {
     "serial": 5,
@@ -37,7 +37,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-05.png"
+    "photo": "assets/player-05.webp"
   },
   {
     "serial": 6,
@@ -45,7 +45,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Captain",
-    "photo": "assets/player-06.jpeg"
+    "photo": "assets/player-06.webp"
   },
   {
     "serial": 7,
@@ -53,7 +53,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Captain",
-    "photo": "assets/player-07.jpg"
+    "photo": "assets/player-07.webp"
   },
   {
     "serial": 8,
@@ -61,7 +61,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-08.jpg"
+    "photo": "assets/player-08.webp"
   },
   {
     "serial": 9,
@@ -69,7 +69,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-09.png"
+    "photo": "assets/player-09.webp"
   },
   {
     "serial": 10,
@@ -77,7 +77,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-10.jpeg"
+    "photo": "assets/player-10.webp"
   },
   {
     "serial": 11,
@@ -85,7 +85,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-11.jpeg"
+    "photo": "assets/player-11.webp"
   },
   {
     "serial": 12,
@@ -93,7 +93,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-12.jpg"
+    "photo": "assets/player-12.webp"
   },
   {
     "serial": 13,
@@ -101,7 +101,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-13.jpeg"
+    "photo": "assets/player-13.webp"
   },
   {
     "serial": 14,
@@ -109,7 +109,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-14.jpeg"
+    "photo": "assets/player-14.webp"
   },
   {
     "serial": 15,
@@ -117,7 +117,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-15.jpg"
+    "photo": "assets/player-15.webp"
   },
   {
     "serial": 16,
@@ -125,7 +125,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Captain",
-    "photo": "assets/player-16.jpeg"
+    "photo": "assets/player-16.webp"
   },
   {
     "serial": 17,
@@ -133,7 +133,7 @@
     "gender": "Male",
     "category": "Beginner",
     "role": "Captain",
-    "photo": "assets/player-17.png"
+    "photo": "assets/player-17.webp"
   },
   {
     "serial": 18,
@@ -141,7 +141,7 @@
     "gender": "Male",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-18.jpeg"
+    "photo": "assets/player-18.webp"
   },
   {
     "serial": 19,
@@ -149,7 +149,7 @@
     "gender": "Female",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-19.jpeg"
+    "photo": "assets/player-19.webp"
   },
   {
     "serial": 20,
@@ -157,7 +157,7 @@
     "gender": "Female",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-20.jpeg"
+    "photo": "assets/player-20.webp"
   },
   {
     "serial": 21,
@@ -165,7 +165,7 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-21.jpeg"
+    "photo": "assets/player-21.webp"
   },
   {
     "serial": 22,
@@ -173,7 +173,7 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-22.jpeg"
+    "photo": "assets/player-22.webp"
   },
   {
     "serial": 23,
@@ -181,7 +181,7 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-23.jpeg"
+    "photo": "assets/player-23.webp"
   },
   {
     "serial": 24,
@@ -189,7 +189,7 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-24.jpeg"
+    "photo": "assets/player-24.webp"
   },
   {
     "serial": 25,
@@ -197,7 +197,7 @@
     "gender": "Female",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-25.jpg"
+    "photo": "assets/player-25.webp"
   },
   {
     "serial": 26,
@@ -205,7 +205,7 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-26.png"
+    "photo": "assets/player-26.webp"
   },
   {
     "serial": 27,
@@ -213,7 +213,7 @@
     "gender": "Female",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-27.jpg"
+    "photo": "assets/player-27.webp"
   },
   {
     "serial": 28,
@@ -221,7 +221,7 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-28.jpeg"
+    "photo": "assets/player-28.webp"
   },
   {
     "serial": 29,
@@ -229,7 +229,7 @@
     "gender": "Female",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-29.jpg"
+    "photo": "assets/player-29.webp"
   },
   {
     "serial": 30,
@@ -237,7 +237,7 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-30.jpg"
+    "photo": "assets/player-30.webp"
   },
   {
     "serial": 31,
@@ -245,15 +245,15 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-31.jpeg"
+    "photo": "assets/player-31.webp"
   },
   {
     "serial": 32,
     "name": "Kriya Shah",
     "gender": "Female",
-    "category": "Beginner",
+    "category": "Never played before",
     "role": "Player",
-    "photo": "assets/player-32.jpeg"
+    "photo": "assets/player-32.webp"
   },
   {
     "serial": 33,
@@ -261,15 +261,15 @@
     "gender": "Female",
     "category": "Intermediate",
     "role": "Player",
-    "photo": "assets/player-33.jpeg"
+    "photo": "assets/player-33.webp"
   },
   {
     "serial": 34,
     "name": "Tanisha Gala",
     "gender": "Female",
-    "category": "Beginner",
+    "category": "Never played before",
     "role": "Player",
-    "photo": "assets/player-34.jpeg"
+    "photo": "assets/player-34.webp"
   },
   {
     "serial": 35,
@@ -277,6 +277,6 @@
     "gender": "Female",
     "category": "Beginner",
     "role": "Player",
-    "photo": "assets/player-35.jpeg"
+    "photo": "assets/player-35.webp"
   }
 ]
