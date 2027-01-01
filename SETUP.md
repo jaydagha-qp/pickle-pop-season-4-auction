@@ -11,10 +11,8 @@ A public live-auction dashboard with admin-only controls, built from the uploade
 - Supabase Realtime updates for connected viewers.
 - Pickle Pop black / neon blue / neon pink visual theme.
 
-## Important roster and pricing note
-The response sheet has two players whose category is `Never played before`. Your auction rules currently define only Intermediate and Beginner slots/prices. These two entries are deliberately not eligible for sale in the app until the organiser decides which roster category they belong to and updates that category in both `players.json` and `picklepop_players` in Supabase.
-
-Captain base prices are not hard-coded because the ranking outcome is not present in the response sheet. The admin enters the applicable captain base price when bringing each captain to the auction block.
+## Category and pricing note
+Players registered as `Never played before` are treated as `Beginner` for this auction. They use the Beginner base price of ₹3 Lakhs and fill the applicable Beginner roster slot (one Beginner boy or one of two Beginner girls). Captain base prices are entered by the organiser based on the captain ranking.
 
 ## 1. Connect Supabase
 Use the Supabase project you already use for `our-expense-split` if you want to keep everything under the same account/project. This setup creates new tables with the `picklepop_` prefix and does not alter the existing expense tables.
