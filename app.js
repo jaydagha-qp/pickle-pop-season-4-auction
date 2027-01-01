@@ -116,6 +116,32 @@ async function unsold(){
  await sb.from("picklepop_auction_state").update({current_player_serial:null,current_bid:null,leading_team_id:null,base_price:null,status:"UNSOLD",updated_at:new Date().toISOString()}).eq("id",1);
  state.current_player_serial=null;await loadAll();setMessage("Player marked UNSOLD.");
 }
+
+async function undoLastSale(){
+ if(!confirm("Undo the most recent player sale? The player will become available again and the team purse will be restored.")) return;
+ const {data,error}=await sb.rpc("picklepop_undo_last_sale");
+ if(error) return setMessage(error.message);
+ await loadAll();
+ setMessage(data || "Most recent sale undone. The player is available for auction again.");
+}
+async function undoLastAction(){
+ if(!confirm("Undo the most recent reversible auction action? This can remove the latest UNSOLD entry or clear the current live player.")) return;
+ const {data,error}=await sb.rpc("picklepop_undo_last_action");
+ if(error) return setMessage(error.message);
+ await loadAll();
+ setMessage(data || "Last reversible auction action undone.");
+}
+async function resetEntireAuction(){
+ const first=confirm("RESET THE ENTIRE AUCTION? This permanently clears every sale and unsold result, and restores the auction to WAITING. Team names, budgets, players and admin accounts will be kept.");
+ if(!first) return;
+ const second=prompt('Type RESET to confirm clearing all auction results.');
+ if(second!=="RESET") return setMessage("Reset cancelled. No data was changed.");
+ const {data,error}=await sb.rpc("picklepop_reset_auction");
+ if(error) return setMessage(error.message);
+ await loadAll();
+ setMessage(data || "Auction results cleared. Teams, budgets, players and admin accounts were preserved.");
+}
+
 $("playerSearch").addEventListener("input",renderPlayers);
 $("adminToggle").onclick=()=> $("adminPanel").classList.toggle("hidden");
 $("loginBtn").onclick=login;
@@ -124,6 +150,9 @@ $("startPlayer").onclick=()=>startPlayer().catch(e=>setMessage(e.message));
 $("updateBid").onclick=()=>updateBid().catch(e=>setMessage(e.message));
 $("sellPlayer").onclick=()=>sell().catch(e=>setMessage(e.message));
 $("unsoldPlayer").onclick=()=>unsold().catch(e=>setMessage(e.message));
+$("undoLastSale").onclick=()=>undoLastSale().catch(e=>setMessage(e.message));
+$("undoLastAction").onclick=()=>undoLastAction().catch(e=>setMessage(e.message));
+$("resetAuction").onclick=()=>resetEntireAuction().catch(e=>setMessage(e.message));
 if(!ready){$("connection").textContent="SETUP REQUIRED";$("adminToggle").onclick=()=>{$("adminPanel").classList.remove("hidden");$("adminPanel").innerHTML='<p><b>Connect Supabase first.</b> Follow SETUP.md in the project ZIP, then add your project URL and anon key to app.js.</p>'};}
 else{
  sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
